@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Attendance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="header">
+
+<h1>🎓 Real-Time Student Attendance System</h1>
+
+<p id="clock"></p>
+
+
+</div>
+<div class="controls">
+<input type="text" id="searchStudent" placeholder="Enter Student ID">
+
+<button onclick="searchStudent()">Search Student</button>
+
+
+<select id="session">
+<option value="Session1">Session 1</option>
+<option value="Session2">Session 2</option>
+<option value="Session3">Session 3</option>
+</select>
+
+
+<button onclick="simulateEvents()">Simulate 1000 Events</button>
+<button onclick="autoStream()">Start Auto Stream</button>
+<button onclick="stopStream()">Stop Auto Stream</button>
+
+</div>
+
+<div class="dashboard">
+    <div class="card">
+
+<h3>Student Details</h3>
+
+<p id="studentDetails">Search a student to view details</p>
+
+</div>
+
+<div class="card counter">
+<h3>Active Students</h3>
+<p id="activeCount">0</p>
+</div>
+
+<div class="card counter">
+<h3>Total Events</h3>
+<p id="eventCount">0</p>
+</div>
+
+<div class="card counter">
+<h3>Top Session</h3>
+<p id="topSession">Session1</p>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Device Usage</h3>
+
+<ul id="deviceUsage"></ul>
+
+</div>
+
+<div class="card">
+
+<h3>Active Students</h3>
+
+<ul id="activeStudents"></ul>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Session Attendance</h3>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<div class="card">
+
+<h3>Recent Activity (Last 5 min)</h3>
+
+<ul id="activity"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
